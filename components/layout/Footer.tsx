@@ -71,7 +71,10 @@ export default function Footer() {
 
       <div className="mx-auto mt-6 flex max-w-7xl flex-col-reverse gap-3 text-xs text-warm-white/50 sm:flex-row sm:items-center sm:justify-between sm:pr-24">
         <p>© {new Date().getFullYear()} Kuhane Etno-Hostal. Rapa Nui, Chile.</p>
-        <div className="flex items-center gap-5">
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+          <a href="/politica-cancelacion" className="underline underline-offset-2 hover:text-warm-white/80">
+            {ui.cancellationLabel}
+          </a>
           <a
             href="/documents/certificado-sernatur.pdf"
             target="_blank"

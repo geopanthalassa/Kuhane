@@ -657,6 +657,7 @@ const ui = {
   exploreLabel: "Explore",
   contactLabel: "Contact",
   sernaturCertLabel: "SERNATUR Certificate",
+  cancellationLabel: "Cancellation policy",
   almaLabel: "Alma, in the Rapanui language",
   // 24/9/2026: footer credit, requested by Andre — links to
   // https://www.nukumarketing.com/ (URL confirmed by Andre, not invented).
