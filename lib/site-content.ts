@@ -784,8 +784,8 @@ export const habitaciones: Habitacion[] = [
     // $90.000). Tarifa plana por persona, por noche. Temporada alta
     // (dic-feb) sube a $92.000 — hay que volver a cambiar este valor
     // cuando empiece diciembre, el sitio no cambia de temporada solo.
-    precio: "$80.000 por persona, por noche",
-    precioPersonaCLP: 80000,
+    precio: "Desde $85.000 por persona, por noche (baja mientras más personas y más noches)",
+    precioPersonaCLP: 85000,
     fotos: ["/images/habitaciones/mahatu/mahatu_01.jpg", "/images/habitaciones/mahatu/mahatu_02.jpg"],
     // Sin sceneId — Mahatu no tiene escena propia en el tour Tourify.
   },
@@ -800,8 +800,8 @@ export const habitaciones: Habitacion[] = [
     caracteristicas: "Ventanal hacia terraza y jardín",
     // 9/10/2026: misma tarifa que Mahatu, precio de temporada baja
     // actualizado por Andre (antes $90.000).
-    precio: "$80.000 por persona, por noche",
-    precioPersonaCLP: 80000,
+    precio: "Desde $85.000 por persona, por noche (baja mientras más personas y más noches)",
+    precioPersonaCLP: 85000,
     fotos: ["/images/habitaciones/vaiana/vaiana_01.jpg", "/images/habitaciones/vaiana/vaiana_02.jpg"],
     // Esta es, además, la escena con la que abre el tour completo
     // (mismo sceneId que tourVirtual.embedUrl más abajo).
@@ -818,8 +818,8 @@ export const habitaciones: Habitacion[] = [
     caracteristicas: "2 ambientes conectados · ventanal hacia terraza y jardín",
     // 9/10/2026: precio de temporada baja actualizado por Andre (antes
     // $90.000), misma tarifa plana que las demás habitaciones.
-    precio: "$80.000 por persona, por noche",
-    precioPersonaCLP: 80000,
+    precio: "Desde $85.000 por persona, por noche (baja mientras más personas y más noches)",
+    precioPersonaCLP: 85000,
     fotos: [
       "/images/habitaciones/ohana/ohana_02.jpg",
       "/images/habitaciones/ohana/ohana_01.jpg",
@@ -843,8 +843,8 @@ export const habitaciones: Habitacion[] = [
     caracteristicas: "Vista a jardín y patio interior",
     // 9/10/2026: precio de temporada baja actualizado por Andre (antes
     // $90.000), misma tarifa plana que las demás habitaciones.
-    precio: "$80.000 por persona, por noche",
-    precioPersonaCLP: 80000,
+    precio: "Desde $85.000 por persona, por noche (baja mientras más personas y más noches)",
+    precioPersonaCLP: 85000,
     // hare_01 (screenshot con flechas/puntos de un carrusel web) y
     // hare_02/03 (muestran 2 camas individuales, no coincide con "1
     // individual + 1 doble") se sacaron por dudosas — ver nota a Andre
@@ -865,8 +865,8 @@ export const habitaciones: Habitacion[] = [
     caracteristicas: "Bungalow a metros de la plataforma costera, con terraza",
     // 9/10/2026: precio de temporada baja actualizado por Andre (antes
     // $115.000). Temporada alta (dic-feb) sube a $116.000.
-    precio: "$96.000 por persona, por noche",
-    precioPersonaCLP: 96000,
+    precio: "Desde $100.000 por persona, por noche (baja mientras más personas y más noches)",
+    precioPersonaCLP: 100000,
     fotos: ["/images/habitaciones/calipso/calipso_01.jpg", "/images/habitaciones/calipso/calipso_02.jpg"],
     sceneId: "b1G_5z-z2lx",
   },
@@ -883,8 +883,8 @@ export const habitaciones: Habitacion[] = [
     caracteristicas: "Bungalow a metros de la plataforma costera, con terraza",
     // 9/10/2026: misma tarifa que Calipso, precio de temporada baja
     // actualizado por Andre (antes $115.000).
-    precio: "$96.000 por persona, por noche",
-    precioPersonaCLP: 96000,
+    precio: "Desde $100.000 por persona, por noche (baja mientras más personas y más noches)",
+    precioPersonaCLP: 100000,
     fotos: ["/images/habitaciones/uta/uta_01.jpg", "/images/habitaciones/uta/uta_02.jpg"],
     sceneId: "XYNd2mLPYCT",
   },
@@ -902,8 +902,8 @@ export const habitaciones: Habitacion[] = [
     // 9/10/2026: precio de temporada baja actualizado por Andre (antes
     // $125.000) — ahora igual al de Calipso/Uta. Temporada alta (dic-feb)
     // sube a $116.000.
-    precio: "$96.000 por persona, por noche",
-    precioPersonaCLP: 96000,
+    precio: "Desde $100.000 por persona, por noche (baja mientras más personas y más noches)",
+    precioPersonaCLP: 100000,
     fotos: ["/images/habitaciones/moana/moana_02.jpg", "/images/habitaciones/moana/moana_01.jpg"],
     sceneId: "yZnH7bktDU",
   },
