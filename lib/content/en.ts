@@ -401,8 +401,8 @@ const habitaciones: Habitacion[] = [
     // 4/10/2026: matches lib/site-content.ts — updated to Andre's new rate
     // table ("Web directo" column), flat rate per person/night. Replaces
     // the old two-tier price from the previous Booking-based calculation.
-    precio: "From $85,000 CLP per person, per night (lower for more guests and longer stays)",
-    precioPersonaCLP: 85000,
+    precio: "From $80,000 CLP per person, per night (lower for more guests and longer stays)",
+    precioPersonaCLP: 80000,
     fotos: ["/images/habitaciones/mahatu/mahatu_01.jpg", "/images/habitaciones/mahatu/mahatu_02.jpg"],
   },
   {
@@ -415,8 +415,8 @@ const habitaciones: Habitacion[] = [
     servicios: ["Hot water", "Fan", "Wifi", "Towels and linens included"],
     caracteristicas: "Large window facing the terrace and garden",
     // 4/10/2026: same rate as Mahatu — see that entry.
-    precio: "From $85,000 CLP per person, per night (lower for more guests and longer stays)",
-    precioPersonaCLP: 85000,
+    precio: "From $80,000 CLP per person, per night (lower for more guests and longer stays)",
+    precioPersonaCLP: 80000,
     fotos: ["/images/habitaciones/vaiana/vaiana_01.jpg", "/images/habitaciones/vaiana/vaiana_02.jpg"],
     sceneId: "qm4nM0jAXD",
   },
@@ -433,8 +433,8 @@ const habitaciones: Habitacion[] = [
     // 4, and 6 guests (same flat rate as the other rooms) — see
     // lib/site-content.ts. No 1-guest row, consistent with the real
     // minimum of 2.
-    precio: "From $85,000 CLP per person, per night (lower for more guests and longer stays)",
-    precioPersonaCLP: 85000,
+    precio: "From $80,000 CLP per person, per night (lower for more guests and longer stays)",
+    precioPersonaCLP: 80000,
     fotos: [
       "/images/habitaciones/ohana/ohana_02.jpg",
       "/images/habitaciones/ohana/ohana_01.jpg",
@@ -456,8 +456,8 @@ const habitaciones: Habitacion[] = [
     // 4/10/2026: no longer blocked — Andre's new rate table brings a real
     // figure for Hare: $90,000 per person for 1, 2, and 3 guests (same
     // flat rate as the other rooms). See lib/site-content.ts.
-    precio: "From $85,000 CLP per person, per night (lower for more guests and longer stays)",
-    precioPersonaCLP: 85000,
+    precio: "From $80,000 CLP per person, per night (lower for more guests and longer stays)",
+    precioPersonaCLP: 80000,
     fotos: ["/images/habitaciones/hare/hare_04.jpg", "/images/habitaciones/hare/hare_05.jpg"],
     sceneId: "ybcsFeWhe",
   },
