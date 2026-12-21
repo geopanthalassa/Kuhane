@@ -605,7 +605,7 @@ const reserva = {
   // Cancellation policy — confirmed by Andre (10/14/2026): same terms as
   // the Spanish version in site-content.ts.
   cancelacionNote:
-    "Your booking is confirmed with a 50% deposit of the total. If you cancel more than 30 days in advance, it's fully refunded. Between 30 and 8 days before, half of the deposit is refunded. With 7 days or less, or if you don't show up, the deposit is forfeited.",
+    "Your booking is confirmed with a 50% deposit of the total. If you cancel more than 30 days in advance, it's fully refunded. With 30 days or less, or if you don't show up, the deposit is forfeited.",
   cancelacionLink: "See full cancellation policy",
   monthsShort: [
     "Jan", "Feb", "Mar", "Apr", "May", "Jun",

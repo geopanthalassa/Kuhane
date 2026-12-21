@@ -8,8 +8,9 @@ import { site } from "@/lib/site-content";
 // (se revisó todo el código de ambos proyectos antes de escribir esto —
 // regla del proyecto: NO INVENTAR DATOS). Los números de esta política
 // fueron confirmados directamente por Andre en el chat (14/10/2026):
-// seña 50% del total; más de 30 días antes se devuelve completa; entre
-// 30 y 8 días se devuelve la mitad de la seña (25% del total); 7 días o
+// seña 50% del total; más de 30 días antes se devuelve completa.
+// 21/12/2026: Andre pidió la misma política en todos lados (igual que
+// Booking): con 30 días o menos, o no-show, se retiene la seña. Antes: 30-8 días mitad, 7 días o
 // menos, o no-show, se pierde la seña completa.
 export const metadata: Metadata = {
   title: "Política de cancelación",
@@ -56,12 +57,8 @@ export default function PoliticaCancelacionPage() {
                   devuelve el 100% de la seña.
                 </li>
                 <li>
-                  <strong className="text-stone">Entre 30 y 8 días antes de tu llegada:</strong> se
-                  devuelve el 50% de la seña — es decir, el 25% del total de tu reserva.
-                </li>
-                <li>
-                  <strong className="text-stone">7 días o menos antes de tu llegada, o si no te
-                  presentas (no-show):</strong> la seña no se devuelve.
+                  <strong className="text-stone">30 días o menos antes de tu llegada, o si no te
+                  presentas (no-show):</strong> la seña (50% del total) no se devuelve.
                 </li>
               </ul>
               <p className="mt-4 leading-relaxed">

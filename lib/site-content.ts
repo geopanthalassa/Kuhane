@@ -1113,7 +1113,7 @@ export const reserva = {
   // no-show, se pierde. No existía ninguna versión de esto antes en el
   // sitio ni en Nuku OS — es la primera vez que se escribe.
   cancelacionNote:
-    "La reserva se confirma con una seña del 50% del total. Si cancelas con más de 30 días de anticipación, se devuelve completa. Entre 30 y 8 días antes, se devuelve la mitad de la seña. Con 7 días o menos, o si no llegas, se pierde la seña.",
+    "La reserva se confirma con una seña del 50% del total. Si cancelas con más de 30 días de anticipación, se devuelve completa. Con 30 días o menos, o si no llegas, se pierde la seña.",
   cancelacionLink: "Ver política de cancelación completa",
   monthsShort: [
     "ene", "feb", "mar", "abr", "may", "jun",
